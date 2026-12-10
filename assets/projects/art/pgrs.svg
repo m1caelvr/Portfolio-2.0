@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" fill="none">
+ <defs>
+  <radialGradient id="paper" cx=".67" cy=".31" r=".9"><stop stop-color="#766482"/><stop offset="1" stop-color="#322b41"/></radialGradient>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#e8d6ef" opacity=".25"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V5" stroke="#ccb5d7" opacity=".45" stroke-width="1"/></pattern>
+ </defs>
+ <rect width="800" height="430" fill="url(#paper)"/><rect width="800" height="430" fill="url(#grid)"/>
+ <g stroke="#e8d6ef" opacity=".38"><path d="M32 40h14m-7-7v14m715 343h14m-7-7v14M39 369v17h21M740 44h21v17"/></g>
+ <g transform="translate(400 214) rotate(-20)" stroke="#e6d8f3">
+ <ellipse rx="150" ry="82" stroke-width="19" opacity=".22"/><ellipse rx="150" ry="82" stroke-width="2" stroke-dasharray="4 8"/>
+ <path d="M-150 0a150 82 0 0 1 244 -64m-5 -17 15 24-31 3M150 0a150 82 0 0 1-244 64m5 18-15-24 31-3" stroke-width="5"/>
+ <ellipse rx="97" ry="51" stroke-width="1.4"/><rect x="-39" y="-25" width="78" height="50" rx="10" fill="#292136" stroke-width="2"/><path d="m-12-1 9 9 17-19" stroke-width="4"/></g>
+</svg>

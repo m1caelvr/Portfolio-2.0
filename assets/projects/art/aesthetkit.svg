@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" fill="none">
+ <defs>
+  <radialGradient id="paper" cx=".67" cy=".31" r=".9"><stop stop-color="#896a52"/><stop offset="1" stop-color="#3d3028"/></radialGradient>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ead0b1" opacity=".25"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V5" stroke="#d9b089" opacity=".45" stroke-width="1"/></pattern>
+ </defs>
+ <rect width="800" height="430" fill="url(#paper)"/><rect width="800" height="430" fill="url(#grid)"/>
+ <g stroke="#ead0b1" opacity=".38"><path d="M32 40h14m-7-7v14m715 343h14m-7-7v14M39 369v17h21M740 44h21v17"/></g>
+ <g transform="translate(400 216) rotate(-9)" stroke="#e1bc91" stroke-width="2"><rect x="-133" y="-89" width="266" height="178" rx="12" fill="#3b302b"/><circle cx="-56" cy="3" r="33" fill="url(#hatch)"/><rect x="9" y="-30" width="68" height="66" rx="10"/><path d="M-108-64h65m-65 126h213" stroke-dasharray="4 6"/></g>
+</svg>
